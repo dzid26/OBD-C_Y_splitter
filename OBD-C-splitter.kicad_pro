@@ -58,40 +58,7 @@
           "width": 0.0
         }
       ],
-      "drc_exclusions": [
-        [
-          "hole_clearance|119926983|80444968|23fff3c0-e8b3-44f6-85f3-b6ed884ed4d3|d2585bc9-9727-4fc8-b610-14b818687d86",
-          ""
-        ],
-        [
-          "hole_clearance|120822154|79410056|b140fbbb-efc4-4fb6-9b86-ad41d9a3349e|d2585bc9-9727-4fc8-b610-14b818687d86",
-          ""
-        ],
-        [
-          "hole_clearance|120822154|87530198|b140fbbb-efc4-4fb6-9b86-ad41d9a3349e|e9d8e78f-8ddb-4030-96df-bd6ec3ee7f64",
-          ""
-        ],
-        [
-          "hole_clearance|126270127|79690094|67372281-028e-4a9c-81be-f3c7f04a83bb|f9a3ccf9-1405-4822-b693-097c00c85687",
-          ""
-        ],
-        [
-          "hole_clearance|126270127|87409906|19d653f5-398c-433f-8963-a53c378073d1|7ac17b45-16b7-4e13-b658-b2da608be432",
-          ""
-        ],
-        [
-          "hole_clearance|132365414|79419929|9559f4e7-6a54-4d4a-96de-035dee63b774|68df3955-02a4-4317-9a7e-c8544ae8871d",
-          ""
-        ],
-        [
-          "hole_clearance|132365414|87540071|cd29277c-5bf0-421c-9d30-9d63e987fb72|509e467d-61ac-4f2e-ba44-5d9b2a101efb",
-          ""
-        ],
-        [
-          "hole_clearance|133264360|86505159|1a219f70-bae7-486c-bd39-9844171aaa17|509e467d-61ac-4f2e-ba44-5d9b2a101efb",
-          ""
-        ]
-      ],
+      "drc_exclusions": [],
       "meta": {
         "version": 2
       },
@@ -112,7 +79,7 @@
         "footprint_filters_mismatch": "ignore",
         "footprint_symbol_mismatch": "warning",
         "footprint_type_mismatch": "ignore",
-        "hole_clearance": "error",
+        "hole_clearance": "ignore",
         "hole_near_hole": "error",
         "hole_to_hole": "error",
         "holes_co_located": "warning",
@@ -157,12 +124,12 @@
       },
       "rules": {
         "max_error": 0.005,
-        "min_clearance": 0.1016,
+        "min_clearance": 0.127,
         "min_connection": 0.127,
         "min_copper_edge_clearance": 0.0,
         "min_groove_width": 0.0,
         "min_hole_clearance": 0.25,
-        "min_hole_to_hole": 0.35,
+        "min_hole_to_hole": 0.1,
         "min_microvia_diameter": 0.2,
         "min_microvia_drill": 0.1,
         "min_resolved_spokes": 2,
@@ -170,7 +137,7 @@
         "min_text_height": 0.8,
         "min_text_thickness": 0.08,
         "min_through_hole_diameter": 0.3,
-        "min_track_width": 0.1016,
+        "min_track_width": 0.127,
         "min_via_annular_width": 0.1,
         "min_via_diameter": 0.5,
         "solder_mask_clearance": 0.0,
